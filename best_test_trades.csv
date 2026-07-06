@@ -1,0 +1,6 @@
+date,entry_price,exit_price,stop_loss,take_profit,position_size,pnl,exit_reason
+2026-06-23,376.47,373.72,370.32,382.62,16,-56.0,market_close
+2026-06-26,364.65,374.04,355.07,374.23,10,86.52,take_profit
+2026-06-30,373.34,372.65,367.1,379.57,16,-22.86,market_close
+2026-07-01,382.61,384.03,374.52,390.7,12,7.86,market_close
+2026-07-02,387.79,389.43,383.32,392.26,22,18.9,market_close
